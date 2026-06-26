@@ -43,3 +43,31 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+# ===================================================
+# 🔥 BỔ SUNG CHUẨN SENIOR (BẢO MẬT & MÔI TRƯỜNG)
+# ===================================================
+
+# 1. Các file chứa Biến môi trường, API Key, Token
+.env
+.env*
+*.env
+
+# 2. File chứa Key chữ ký (Signing Keys) để build app thật (Tuyệt đối không để lộ)
+key.properties
+**/*.keystore
+**/*.jks
+
+# 3. File rác hệ điều hành Windows (Mặc định nó mới có DS_Store của Mac)
+Thumbs.db
+ehthumbs.db
+$RECYCLE.BIN/
+
+# 4. File cấu hình Firebase (Nếu ông dùng Firebase làm Backend)
+# (Mở comment 2 dòng dưới nếu làm repo Public, còn làm private nội bộ team thì để lại cũng được)
+# android/app/google-services.json
+# ios/Runner/GoogleService-Info.plist
+
+# 5. Các file code tự động sinh (Code generation)
+# (Chỉ dùng nếu team ông xài thư viện tự sinh code như Freezed, Json_serializable)
+# *.g.dart
+# *.freezed.dart
